@@ -599,7 +599,6 @@ margin-left: 0px;
   font-weight: 500;
 }
 
-/* Плашка со стажем работы */
 .experience-badge {
   max-width: 1200px;
   margin: 0 auto 40px;
@@ -664,55 +663,22 @@ margin-left: 0px;
   text-align: left;
   margin-bottom: 15px;
 }
-
-.video-container {
+.video-cont {
   max-width: 800px;
+  width: 100%;
   margin: 0 auto 30px;
   border-radius: 20px;
   overflow: hidden;
   border: 2px solid #F89B3E;
-  box-shadow: 0px 4px 20px rgba(0, 0, 0, 0.1);
-  background: #000;
+  box-shadow: 0px 4px 20px rgba(0, 0, 0, 0.12);
+  background-color: #000;
 }
-
 .contest-video {
   width: 100%;
-  height: auto;
+  aspect-ratio: 16 / 9;
   display: block;
 }
-.contest-buttons {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  gap: 20px;
-  flex-wrap: wrap;
-  margin-top: 25px;
-}
 
-
-.contest-buttons .button1 {
-  margin: 0;
-  padding: 15px 45px;
-}
-
-
-.button2 {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  padding: 13px 45px;
-  border-radius: 23px;
-  font-size: 20px;
-  border: 2px solid #F89B3E;
-  background-color: #FFFFFF;
-  text-decoration: none;
-  color: #303433;
-  transition: background 0.3s ease, transform 0.2s ease;
-}
-
-.button2:hover {
-  background-color: #FFE6B4;
-}
 @media (max-width: 768px) {
   body {
     font-size: 16px;
