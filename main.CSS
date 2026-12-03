@@ -665,7 +665,21 @@ margin-left: 0px;
   margin-bottom: 15px;
 }
 
+.video-container {
+  max-width: 800px;
+  margin: 0 auto 30px;
+  border-radius: 20px;
+  overflow: hidden;
+  border: 2px solid #F89B3E;
+  box-shadow: 0px 4px 20px rgba(0, 0, 0, 0.1);
+  background: #000;
+}
 
+.contest-video {
+  width: 100%;
+  height: auto;
+  display: block;
+}
 
 @media (max-width: 768px) {
   body {
